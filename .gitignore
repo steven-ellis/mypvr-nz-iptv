@@ -1,2 +1,6 @@
 .svn
 raw
+conversion
+debug
+dvb-i/*.xml
+dvb-i/*.m3u8
